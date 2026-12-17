@@ -1,0 +1,3012 @@
+{
+  "users": [
+    {
+      "_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "name": "Demo Dataset Creator",
+      "email": "user@inventdataset.ai",
+      "password_hash": "$2b$12$lfB..Q9tQmp8HNrebXriIe68PtLfmgbQ2hrqF4silkHtqilrkEDBS",
+      "role": "user",
+      "created_at": "2026-12-17T05:49:14.289853+00:00"
+    },
+    {
+      "_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "name": "Demo Human Reviewer",
+      "email": "reviewer@inventdataset.ai",
+      "password_hash": "$2b$12$XNT28vkNtkxNFf0Z4UH77OCuWjxfJehKeUFZnzxNKzI5nzKIq.R6y",
+      "role": "reviewer",
+      "created_at": "2026-12-17T05:49:14.289853+00:00"
+    },
+    {
+      "_id": "1a526759-0afc-4cfc-930b-b67176006d8e",
+      "name": "nikita",
+      "email": "nikitachaure56@gmail.com",
+      "password_hash": "$2b$12$.yVlOR1OeSSdwNJWq/O4oeSZkbhwVjSAb7rHe17lUOzWvPNSJNTJK",
+      "role": "user",
+      "created_at": "2026-12-17T07:46:21.746908+00:00"
+    }
+  ],
+  "activities": [
+    {
+      "_id": "bc30fddb-0a0c-4234-9afc-b5608d6c63a2",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "login",
+      "description": "Demo Dataset Creator signed in as user.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T06:15:47.749279+00:00"
+    },
+    {
+      "_id": "4ec2adb2-0914-429a-8fd8-42b6ec164d10",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "generate_dataset",
+      "description": "Generated 15 samples for 'Operating System Dataset' (DEMO mode).",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {
+        "topic": "Operating Systems",
+        "mode": "demo"
+      },
+      "created_at": "2026-12-17T06:20:01.000596+00:00"
+    },
+    {
+      "_id": "69231143-b75a-49c3-a2dd-5644968cb475",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "export_dataset",
+      "description": "Exported 15 sample(s) from 'Operating System Dataset' as JSON.",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {},
+      "created_at": "2026-12-17T06:20:40.603077+00:00"
+    },
+    {
+      "_id": "7133ca0d-c9de-48da-a840-afe0f1d97e03",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "export_dataset",
+      "description": "Exported 15 sample(s) from 'Operating System Dataset' as CSV.",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {},
+      "created_at": "2026-12-17T06:21:07.014898+00:00"
+    },
+    {
+      "_id": "7417e482-298c-4ce9-8a68-16e8a353dd32",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "export_dataset",
+      "description": "Exported 0 sample(s) from 'Operating System Dataset' as CSV.",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {},
+      "created_at": "2026-12-17T06:21:36.802455+00:00"
+    },
+    {
+      "_id": "e742fd32-5822-4c1b-83cc-54efbfcb5670",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "duplicate_scan",
+      "description": "Ran semantic duplicate scan (all-MiniLM-L6-v2, threshold 0.85) on 'Operating System Dataset': found 0 duplicate(s).",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {},
+      "created_at": "2026-12-17T06:22:30.774250+00:00"
+    },
+    {
+      "_id": "5cd88536-3787-43cf-a3d3-1151a329e6ec",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "logout",
+      "description": "Demo Dataset Creator logged out.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T06:24:45.008173+00:00"
+    },
+    {
+      "_id": "9b94f1c3-e281-45a8-8a5a-0dd296cfc302",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "login",
+      "description": "Demo Human Reviewer signed in as reviewer.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T06:24:49.978250+00:00"
+    },
+    {
+      "_id": "f20c451c-efa3-4994-b50a-6eb7450cf9a3",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "review_sample",
+      "description": "Marked sample #1 in 'Operating System Dataset' as approved.",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {
+        "sample_id": "50f5b8a8-c5e0-4807-86b5-caf4305e0050",
+        "review_status": "approved"
+      },
+      "created_at": "2026-12-17T06:25:04.906307+00:00"
+    },
+    {
+      "_id": "76b63cf4-5470-4da9-a37e-8d364389932a",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "review_sample",
+      "description": "Marked sample #1 in 'Operating System Dataset' as approved.",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {
+        "sample_id": "50f5b8a8-c5e0-4807-86b5-caf4305e0050",
+        "review_status": "approved"
+      },
+      "created_at": "2026-12-17T07:41:25.379130+00:00"
+    },
+    {
+      "_id": "9a3bfb54-4662-4846-953f-d689c0c89b6a",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "review_sample",
+      "description": "Marked sample #1 in 'Operating System Dataset' as approved.",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {
+        "sample_id": "50f5b8a8-c5e0-4807-86b5-caf4305e0050",
+        "review_status": "approved"
+      },
+      "created_at": "2026-12-17T07:41:28.934387+00:00"
+    },
+    {
+      "_id": "4c56252a-eece-4ca7-bca3-da0635ea0ea6",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "review_sample",
+      "description": "Marked sample #2 in 'Operating System Dataset' as approved.",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "metadata": {
+        "sample_id": "ff745604-4b8b-4011-a6ac-acb40a7f5346",
+        "review_status": "approved"
+      },
+      "created_at": "2026-12-17T07:41:32.528649+00:00"
+    },
+    {
+      "_id": "937f70b9-1546-4987-aca6-76d709eabee2",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "logout",
+      "description": "Demo Human Reviewer logged out.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T07:41:53.291349+00:00"
+    },
+    {
+      "_id": "fc821d5d-eb34-42b7-ab5f-2ec1a06df72f",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "login",
+      "description": "Demo Dataset Creator signed in as user.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T07:41:58.995294+00:00"
+    },
+    {
+      "_id": "41d63065-5257-46d2-9f08-aec9d2546490",
+      "user_id": "1a526759-0afc-4cfc-930b-b67176006d8e",
+      "user_name": "nikita",
+      "action_type": "register",
+      "description": "Registered new user account (nikitachaure56@gmail.com).",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T07:46:22.145983+00:00"
+    },
+    {
+      "_id": "f1e9f4a3-b7da-45cc-a743-95e38ba48d14",
+      "user_id": "1a526759-0afc-4cfc-930b-b67176006d8e",
+      "user_name": "nikita",
+      "action_type": "generate_dataset",
+      "description": "Generated 10 samples for 'Student Performance' (DEMO mode).",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "metadata": {
+        "topic": "Performance",
+        "mode": "demo"
+      },
+      "created_at": "2026-12-17T07:56:50.940457+00:00"
+    },
+    {
+      "_id": "703b256d-54b4-4370-93e4-705552a2b6c3",
+      "user_id": "1a526759-0afc-4cfc-930b-b67176006d8e",
+      "user_name": "nikita",
+      "action_type": "logout",
+      "description": "nikita logged out.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T07:56:56.612780+00:00"
+    },
+    {
+      "_id": "ce3fd6cc-67ce-40d3-9e19-df2ff3ba8b05",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "login",
+      "description": "Demo Human Reviewer signed in as reviewer.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T07:57:04.102517+00:00"
+    },
+    {
+      "_id": "99c3b5fe-b2a7-4899-9269-68ae60e9aea9",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "logout",
+      "description": "Demo Human Reviewer logged out.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T07:58:10.824860+00:00"
+    },
+    {
+      "_id": "989c77f8-53d8-4896-8d15-229a0707dc69",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "login",
+      "description": "Demo Dataset Creator signed in as user.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T07:59:39.019255+00:00"
+    },
+    {
+      "_id": "f2b20a64-2033-4872-8a0c-b422255e4515",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "generate_dataset",
+      "description": "Generated 15 samples for 'Online Shopping ' (DEMO mode).",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "metadata": {
+        "topic": "shopping",
+        "mode": "demo"
+      },
+      "created_at": "2026-12-17T08:00:45.276150+00:00"
+    },
+    {
+      "_id": "69f86a32-f61f-4195-bad3-13dc85b227e5",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "export_dataset",
+      "description": "Exported 7 sample(s) from 'Online Shopping' as JSON.",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "metadata": {},
+      "created_at": "2026-12-17T08:01:06.153726+00:00"
+    },
+    {
+      "_id": "aca1a209-75c6-47f2-84b5-013924051c30",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "user_name": "Demo Dataset Creator",
+      "action_type": "logout",
+      "description": "Demo Dataset Creator logged out.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T08:01:14.371146+00:00"
+    },
+    {
+      "_id": "dbf2d039-ba35-4ca5-bdb0-2a825adb6a65",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "login",
+      "description": "Demo Human Reviewer signed in as reviewer.",
+      "dataset_id": null,
+      "metadata": {},
+      "created_at": "2026-12-17T08:01:19.217979+00:00"
+    },
+    {
+      "_id": "9210694f-1eed-4d46-b0a9-f78b286437b1",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "review_sample",
+      "description": "Marked sample #1 in 'Online Shopping' as approved.",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "metadata": {
+        "sample_id": "34759f79-c2b1-4e56-80b4-de7c7b1a551d",
+        "review_status": "approved"
+      },
+      "created_at": "2026-12-17T08:01:39.118030+00:00"
+    },
+    {
+      "_id": "7dd7a23a-7405-4296-8ba0-9c3480100d11",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "review_sample",
+      "description": "Marked sample #2 in 'Online Shopping' as rejected.",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "metadata": {
+        "sample_id": "7cd4c979-6612-4d17-b57c-f94d01656c2b",
+        "review_status": "rejected"
+      },
+      "created_at": "2026-12-17T08:01:41.065035+00:00"
+    },
+    {
+      "_id": "3e2b0bff-b1cd-4eed-98aa-9687abb52dcd",
+      "user_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7",
+      "user_name": "Demo Human Reviewer",
+      "action_type": "duplicate_scan",
+      "description": "Ran semantic duplicate scan (all-MiniLM-L6-v2, threshold 0.85) on 'Online Shopping': found 8 duplicate(s).",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "metadata": {},
+      "created_at": "2026-12-17T08:02:05.209695+00:00"
+    }
+  ],
+  "datasets": [
+    {
+      "_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "owner_name": "Demo Dataset Creator",
+      "title": "Operating System Dataset",
+      "topic": "Operating Systems",
+      "description": "Generate question-answer pairs about operating systems covering process scheduling, deadlocks, virtual memory, and synchronization.",
+      "num_samples_requested": 15,
+      "target_audience": "Second-year engineering students",
+      "difficulty": "Medium",
+      "output_format": "Question and Answer",
+      "additional_instructions": "Include clear technical explanations and real OS mechanisms.",
+      "rendered_prompt": "[SYSTEM]\nYou are an expert synthetic dataset engineer. Generate high-precision, non-repetitive, pedagogically sound and structurally valid synthetic dataset samples strictly adhering to the requested schema.\n\n[HUMAN]\nGenerate 15 unique synthetic dataset samples for the following specification:\n\nDataset Title: Operating System Dataset\nTopic / Domain: Operating Systems\nDescription: Generate question-answer pairs about operating systems covering process scheduling, deadlocks, virtual memory, and synchronization.\nTarget Audience: Second-year engineering students\nDifficulty Level: Medium\nOutput Format: Question and Answer\nAdditional Instructions: Include clear technical explanations and real OS mechanisms.\n\nEach JSON object MUST contain:\n- \"question\": A clear, specific question tailored to the target audience and difficulty.\n- \"answer\": A comprehensive, accurate, self-contained answer.\n- \"subtopic\": Specific subtopic within the domain.\n- \"difficulty\": One of \"Easy\", \"Medium\", or \"Hard\".\n\nQuality Directives: Ensure high diversity across subtopics, zero duplicate questions, and complete explanations.\n\nReturn ONLY a valid JSON array of 15 objects with no markdown fencing or commentary.",
+      "applied_prompt_version_id": null,
+      "generation_mode": "demo",
+      "provider": "demo",
+      "model": "demo-synthesizer-v1",
+      "demo_notice": "Demo Mode: No LLM API key is configured in Settings or environment variables. Generated structured demonstration samples tailored to your topic and prompt directives.",
+      "embedding_engine": "all-MiniLM-L6-v2",
+      "similarity_threshold": 0.85,
+      "status": "completed",
+      "stats": {
+        "total_samples": 15,
+        "approved_samples": 2,
+        "rejected_samples": 0,
+        "pending_samples": 13,
+        "duplicate_samples": 0,
+        "valid_samples": 8,
+        "warning_samples": 4,
+        "invalid_samples": 3,
+        "avg_quality_score": 91.2
+      },
+      "created_at": "2026-12-17T06:19:21.020489+00:00",
+      "updated_at": "2026-12-17T07:41:32.517633+00:00"
+    },
+    {
+      "_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "user_id": "1a526759-0afc-4cfc-930b-b67176006d8e",
+      "owner_name": "nikita",
+      "title": "Student Performance",
+      "topic": "Performance",
+      "description": "Dataset containing student academic performance",
+      "num_samples_requested": 10,
+      "target_audience": "Second-year engineering students",
+      "difficulty": "Medium",
+      "output_format": "JSON Records",
+      "additional_instructions": "Generate student records with name, age, subject, attendance percentage, marks, and result.",
+      "rendered_prompt": "[SYSTEM]\nYou are an expert synthetic dataset engineer. Generate high-precision, non-repetitive, pedagogically sound and structurally valid synthetic dataset samples strictly adhering to the requested schema.\n\n[HUMAN]\nGenerate 10 unique synthetic dataset samples for the following specification:\n\nDataset Title: Student Performance\nTopic / Domain: Performance\nDescription:  Dataset containing student academic performance \nTarget Audience: Second-year engineering students\nDifficulty Level: Medium\nOutput Format: JSON Records\nAdditional Instructions: Generate student records with name, age, subject, attendance percentage, marks, and result.\n\nEach JSON object MUST be a structured JSON record containing:\n- \"record_id\": Short unique identifier string (e.g., \"REC-001\").\n- \"category\": Specific sub-domain or concept category.\n- \"difficulty\": One of \"Easy\", \"Medium\", or \"Hard\".\n- \"prompt_or_input\": Realistic scenario, query, or input case.\n- \"expected_output\": Detailed structured answer, resolution, or target output.\n- \"metadata\": Object with \"audience\" and \"key_concepts\" (list of strings).\n\nQuality Directives: Ensure high diversity across subtopics, zero duplicate questions, and complete explanations.\n\nReturn ONLY a valid JSON array of 10 objects with no markdown fencing or commentary.",
+      "applied_prompt_version_id": null,
+      "generation_mode": "demo",
+      "provider": "demo",
+      "model": "demo-synthesizer-v1",
+      "demo_notice": "Demo Mode: No LLM API key is configured in Settings or environment variables. Generated structured demonstration samples tailored to your topic and prompt directives.",
+      "embedding_engine": "all-MiniLM-L6-v2",
+      "similarity_threshold": 0.85,
+      "status": "completed",
+      "stats": {
+        "total_samples": 10,
+        "approved_samples": 0,
+        "rejected_samples": 0,
+        "pending_samples": 10,
+        "duplicate_samples": 4,
+        "valid_samples": 1,
+        "warning_samples": 0,
+        "invalid_samples": 9,
+        "avg_quality_score": 80.2
+      },
+      "created_at": "2026-12-17T07:56:33.782465+00:00",
+      "updated_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "user_id": "253dbabd-1d86-4e04-b69a-dabb7f50b074",
+      "owner_name": "Demo Dataset Creator",
+      "title": "Online Shopping",
+      "topic": "shopping",
+      "description": "Product, Price, Category, Rating",
+      "num_samples_requested": 15,
+      "target_audience": "Second-year engineering students",
+      "difficulty": "Medium",
+      "output_format": "JSON Records",
+      "additional_instructions": "",
+      "rendered_prompt": "[SYSTEM]\nYou are an expert synthetic dataset engineer. Generate high-precision, non-repetitive, pedagogically sound and structurally valid synthetic dataset samples strictly adhering to the requested schema.\n\n[HUMAN]\nGenerate 15 unique synthetic dataset samples for the following specification:\n\nDataset Title: Online Shopping \nTopic / Domain: shopping\nDescription: Product, Price, Category, Rating\nTarget Audience: Second-year engineering students\nDifficulty Level: Medium\nOutput Format: JSON Records\nAdditional Instructions: None\n\nEach JSON object MUST be a structured JSON record containing:\n- \"record_id\": Short unique identifier string (e.g., \"REC-001\").\n- \"category\": Specific sub-domain or concept category.\n- \"difficulty\": One of \"Easy\", \"Medium\", or \"Hard\".\n- \"prompt_or_input\": Realistic scenario, query, or input case.\n- \"expected_output\": Detailed structured answer, resolution, or target output.\n- \"metadata\": Object with \"audience\" and \"key_concepts\" (list of strings).\n\nQuality Directives: Ensure high diversity across subtopics, zero duplicate questions, and complete explanations.\n\nReturn ONLY a valid JSON array of 15 objects with no markdown fencing or commentary.",
+      "applied_prompt_version_id": null,
+      "generation_mode": "demo",
+      "provider": "demo",
+      "model": "demo-synthesizer-v1",
+      "demo_notice": "Demo Mode: No LLM API key is configured in Settings or environment variables. Generated structured demonstration samples tailored to your topic and prompt directives.",
+      "embedding_engine": "all-MiniLM-L6-v2",
+      "similarity_threshold": 0.85,
+      "status": "completed",
+      "stats": {
+        "total_samples": 15,
+        "approved_samples": 1,
+        "rejected_samples": 1,
+        "pending_samples": 13,
+        "duplicate_samples": 8,
+        "valid_samples": 1,
+        "warning_samples": 6,
+        "invalid_samples": 8,
+        "avg_quality_score": 84.3
+      },
+      "created_at": "2026-12-17T08:00:44.498135+00:00",
+      "updated_at": "2026-12-17T08:02:05.203913+00:00"
+    }
+  ],
+  "prompt_versions": [],
+  "settings": [],
+  "samples": [
+    {
+      "_id": "50f5b8a8-c5e0-4807-86b5-caf4305e0050",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 1,
+      "content": {
+        "question": "Explain the structural and scheduling differences between a process and a thread in an operating system.",
+        "answer": "A process is an independent execution unit with its own virtual address space, file descriptors, and OS resources, whereas a thread is a lightweight execution path within a process that shares the process's code, data, and heap segments while maintaining its own program counter, registers, and stack. Context switching between threads of the same process is faster because it avoids flushing the TLB and switching page tables.",
+        "subtopic": "Process vs Thread",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "Explain the structural and scheduling differences between a process and a thread in an operating system.",
+        "answer": "A process is an independent execution unit with its own virtual address space, file descriptors, and OS resources, whereas a thread is a lightweight execution path within a process that shares the process's code, data, and heap segments while maintaining its own program counter, registers, and stack. Context switching between threads of the same process is faster because it avoids flushing the TLB and switching page tables.",
+        "subtopic": "Process vs Thread",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (67 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (5 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "approved",
+      "reviewer_comment": "",
+      "reviewed_by": "Demo Human Reviewer",
+      "reviewed_at": "2026-12-17T07:41:28.918492+00:00",
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.4908,
+      "created_at": "2026-12-17T06:19:21.020489+00:00",
+      "reviewed_by_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7"
+    },
+    {
+      "_id": "ff745604-4b8b-4011-a6ac-acb40a7f5346",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 2,
+      "content": {
+        "question": "What are the four Coffman conditions required for a deadlock to occur, and how can an OS prevent them?",
+        "answer": "Deadlock requires four simultaneous conditions: (1) Mutual Exclusion, (2) Hold and Wait, (3) No Preemption, and (4) Circular Wait. An OS can prevent deadlock by breaking any one condition\u2014for example, enforcing a strict global resource ordering breaks Circular Wait, or requiring processes to request all needed resources atomically breaks Hold and Wait.",
+        "subtopic": "Deadlock Conditions",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "What are the four Coffman conditions required for a deadlock to occur, and how can an OS prevent them?",
+        "answer": "Deadlock requires four simultaneous conditions: (1) Mutual Exclusion, (2) Hold and Wait, (3) No Preemption, and (4) Circular Wait. An OS can prevent deadlock by breaking any one condition\u2014for example, enforcing a strict global resource ordering breaks Circular Wait, or requiring processes to request all needed resources atomically breaks Hold and Wait.",
+        "subtopic": "Deadlock Conditions",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 72,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (52 words in response)."
+          },
+          "relevance": {
+            "status": "failed",
+            "message": "Low lexical alignment with requested topic 'Operating Systems'."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "approved",
+      "reviewer_comment": "",
+      "reviewed_by": "Demo Human Reviewer",
+      "reviewed_at": "2026-12-17T07:41:32.517633+00:00",
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.3962,
+      "created_at": "2026-12-17T06:19:21.020489+00:00",
+      "reviewed_by_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7"
+    },
+    {
+      "_id": "4b8dd669-b221-4637-bc4b-fc34acd0956b",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 3,
+      "content": {
+        "question": "How does paging enable virtual memory, and what role does the Translation Lookaside Buffer (TLB) play?",
+        "answer": "Paging divides virtual memory into fixed-size pages and physical RAM into matching frames, allowing non-contiguous physical allocation via a per-process page table. Because reading page tables from RAM on every memory access would halve performance, the hardware TLB caches recent virtual-to-physical frame translations for single-cycle lookup.",
+        "subtopic": "Virtual Memory & Paging",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "How does paging enable virtual memory, and what role does the Translation Lookaside Buffer (TLB) play?",
+        "answer": "Paging divides virtual memory into fixed-size pages and physical RAM into matching frames, allowing non-contiguous physical allocation via a per-process page table. Because reading page tables from RAM on every memory access would halve performance, the hardware TLB caches recent virtual-to-physical frame translations for single-cycle lookup.",
+        "subtopic": "Virtual Memory & Paging",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (46 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (3 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.552,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "8e76b898-6975-43e6-9a0c-0ee8d49fbdbc",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 4,
+      "content": {
+        "question": "Compare Shortest Job First (SJF) and Round Robin (RR) CPU scheduling in terms of turnaround time and starvation.",
+        "answer": "SJF minimizes average waiting time by running the shortest CPU burst next, but long jobs can suffer starvation if short jobs continually arrive. Round Robin assigns a fixed time quantum to each ready process in a FIFO queue, guaranteeing bounded response time and eliminating starvation at the cost of higher context-switch overhead if the quantum is too small.",
+        "subtopic": "CPU Scheduling Algorithms",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "Compare Shortest Job First (SJF) and Round Robin (RR) CPU scheduling in terms of turnaround time and starvation.",
+        "answer": "SJF minimizes average waiting time by running the shortest CPU burst next, but long jobs can suffer starvation if short jobs continually arrive. Round Robin assigns a fixed time quantum to each ready process in a FIFO queue, guaranteeing bounded response time and eliminating starvation at the cost of higher context-switch overhead if the quantum is too small.",
+        "subtopic": "CPU Scheduling Algorithms",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (58 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.5079,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "f98e1dd8-99f7-48bf-940a-46a813cd0aec",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 5,
+      "content": {
+        "question": "When should a developer use a binary semaphore versus a mutex for thread synchronization?",
+        "answer": "A mutex enforces ownership: only the thread that acquires the mutex can release it, enabling priority inheritance to mitigate priority inversion. A semaphore is a signaling mechanism without strict ownership, making it suitable for producer-consumer coordination or counting available resource slots across multiple threads.",
+        "subtopic": "Semaphore vs Mutex",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "When should a developer use a binary semaphore versus a mutex for thread synchronization?",
+        "answer": "A mutex enforces ownership: only the thread that acquires the mutex can release it, enabling priority inheritance to mitigate priority inversion. A semaphore is a signaling mechanism without strict ownership, making it suitable for producer-consumer coordination or counting available resource slots across multiple threads.",
+        "subtopic": "Semaphore vs Mutex",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 88,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (44 words in response)."
+          },
+          "relevance": {
+            "status": "warning",
+            "message": "Moderate topic keyword overlap; verify domain specificity during human review."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.4223,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "af38157a-cc67-4db0-b362-7cfe16bf47a5",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 6,
+      "content": {
+        "question": "Why does Belady's Anomaly occur in FIFO page replacement but not in Least Recently Used (LRU)?",
+        "answer": "Belady's Anomaly occurs when allocating more physical frames increases page faults. FIFO is not a stack algorithm\u2014the set of pages held in k frames is not necessarily a subset of pages held in k+1 frames. LRU satisfies the stack property because the k most recently used pages are always a subset of the k+1 most recently used pages.",
+        "subtopic": "Page Replacement (LRU vs FIFO)",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "Why does Belady's Anomaly occur in FIFO page replacement but not in Least Recently Used (LRU)?",
+        "answer": "Belady's Anomaly occurs when allocating more physical frames increases page faults. FIFO is not a stack algorithm\u2014the set of pages held in k frames is not necessarily a subset of pages held in k+1 frames. LRU satisfies the stack property because the k most recently used pages are always a subset of the k+1 most recently used pages.",
+        "subtopic": "Page Replacement (LRU vs FIFO)",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 72,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (58 words in response)."
+          },
+          "relevance": {
+            "status": "failed",
+            "message": "Low lexical alignment with requested topic 'Operating Systems'."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.427,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "8a247fe5-3958-40f5-8363-496178dad3f5",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 7,
+      "content": {
+        "question": "How does a user-space application safely invoke privileged OS operations via a system call?",
+        "answer": "User programs execute in unprivileged user mode and cannot directly access hardware or kernel memory. To request services like file I/O or process creation, the program executes a trap/syscall instruction (via libc wrappers), which switches the CPU to kernel mode, validates arguments in the kernel syscall handler, performs the operation, and returns to user mode.",
+        "subtopic": "System Calls & Kernel Mode",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "How does a user-space application safely invoke privileged OS operations via a system call?",
+        "answer": "User programs execute in unprivileged user mode and cannot directly access hardware or kernel memory. To request services like file I/O or process creation, the program executes a trap/syscall instruction (via libc wrappers), which switches the CPU to kernel mode, validates arguments in the kernel syscall handler, performs the operation, and returns to user mode.",
+        "subtopic": "System Calls & Kernel Mode",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (55 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (3 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.4976,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "42c3f3f5-3f36-4ed4-91f1-838c40eee7ac",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 8,
+      "content": {
+        "question": "What causes thrashing in a virtual memory system, and how does the Working Set model mitigate it?",
+        "answer": "Thrashing happens when active processes collectively require more frames than available RAM, causing continuous page faults and disk swapping so CPU utilization collapses. Denning's Working Set model tracks the set of pages referenced within a recent time window \u0394; if the sum of working sets exceeds physical memory, the OS suspends a process to restore frame headroom.",
+        "subtopic": "Thrashing & Working Set",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "What causes thrashing in a virtual memory system, and how does the Working Set model mitigate it?",
+        "answer": "Thrashing happens when active processes collectively require more frames than available RAM, causing continuous page faults and disk swapping so CPU utilization collapses. Denning's Working Set model tracks the set of pages referenced within a recent time window \u0394; if the sum of working sets exceeds physical memory, the OS suspends a process to restore frame headroom.",
+        "subtopic": "Thrashing & Working Set",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (57 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (4 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.552,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "07805c06-3ea1-4cef-bcfd-c306d34ff081",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 9,
+      "content": {
+        "question": "How does Copy-on-Write (CoW) optimize the fork() system call in Unix-like operating systems?",
+        "answer": "Instead of eagerly duplicating the parent process's entire address space during fork(), the OS marks shared physical pages as read-only for both parent and child. Only when either process attempts a write does a page-fault handler allocate a private copy of that specific page, drastically reducing memory copies especially when fork() is followed by exec().",
+        "subtopic": "Copy-on-Write (fork)",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "How does Copy-on-Write (CoW) optimize the fork() system call in Unix-like operating systems?",
+        "answer": "Instead of eagerly duplicating the parent process's entire address space during fork(), the OS marks shared physical pages as read-only for both parent and child. Only when either process attempts a write does a page-fault handler allocate a private copy of that specific page, drastically reducing memory copies especially when fork() is followed by exec().",
+        "subtopic": "Copy-on-Write (fork)",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (55 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (5 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.5029,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "b64f940f-8bff-4e2b-b375-42ecc0678279",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 10,
+      "content": {
+        "question": "How do modern OS I/O schedulers balance throughput and latency for SSDs compared to spinning HDDs?",
+        "answer": "HDD schedulers like Elevator/SCAN reorder requests by cylinder to minimize mechanical seek latency. Because NVMe SSDs have no moving heads and support deep parallel submission/completion queues, modern Linux blk-mq schedulers (such as mq-deadline or none) focus on multi-core lockless queuing, fairness, and avoiding starvation rather than seek minimization.",
+        "subtopic": "I/O Scheduling & Disk/NVMe Queues",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "How do modern OS I/O schedulers balance throughput and latency for SSDs compared to spinning HDDs?",
+        "answer": "HDD schedulers like Elevator/SCAN reorder requests by cylinder to minimize mechanical seek latency. Because NVMe SSDs have no moving heads and support deep parallel submission/completion queues, modern Linux blk-mq schedulers (such as mq-deadline or none) focus on multi-core lockless queuing, fairness, and avoiding starvation rather than seek minimization.",
+        "subtopic": "I/O Scheduling & Disk/NVMe Queues",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 88,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (48 words in response)."
+          },
+          "relevance": {
+            "status": "warning",
+            "message": "Moderate topic keyword overlap; verify domain specificity during human review."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.5079,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "efe20ee3-1173-45d4-95c7-b008f3ce8fa0",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 11,
+      "content": {
+        "question": "Compare shared memory and message passing as IPC mechanisms in terms of speed and synchronization complexity.",
+        "answer": "Shared memory maps a common memory region into multiple processes' address spaces, delivering near-memory-bus speed after setup because the kernel is not involved per transfer, though processes must explicitly synchronize access using semaphores or mutexes. Message passing copies data through kernel buffers, which adds syscall/copy overhead but handles synchronization implicitly.",
+        "subtopic": "Inter-Process Communication (IPC)",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "Compare shared memory and message passing as IPC mechanisms in terms of speed and synchronization complexity.",
+        "answer": "Shared memory maps a common memory region into multiple processes' address spaces, delivering near-memory-bus speed after setup because the kernel is not involved per transfer, though processes must explicitly synchronize access using semaphores or mutexes. Message passing copies data through kernel buffers, which adds syscall/copy overhead but handles synchronization implicitly.",
+        "subtopic": "Inter-Process Communication (IPC)",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (50 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (3 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.5029,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "5facd06c-0864-4cf2-9478-ba494f894dc2",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 12,
+      "content": {
+        "question": "What metadata is stored inside a Unix inode, and why are file names stored in directory entries instead?",
+        "answer": "An inode stores file permissions, owner/group IDs, size, timestamps, link count, and pointers to data blocks (direct, indirect, double-indirect), but not the file name. Storing names in directory entries mapping name\u2192inode allows hard links, where multiple directory entries point to the same underlying inode.",
+        "subtopic": "File System Inodes",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "What metadata is stored inside a Unix inode, and why are file names stored in directory entries instead?",
+        "answer": "An inode stores file permissions, owner/group IDs, size, timestamps, link count, and pointers to data blocks (direct, indirect, double-indirect), but not the file name. Storing names in directory entries mapping name\u2192inode allows hard links, where multiple directory entries point to the same underlying inode.",
+        "subtopic": "File System Inodes",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 88,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (44 words in response)."
+          },
+          "relevance": {
+            "status": "warning",
+            "message": "Moderate topic keyword overlap; verify domain specificity during human review."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.1971,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "6eac3b62-72db-4e2f-9234-593847fd062c",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 13,
+      "content": {
+        "question": "How does Dijkstra's Banker's Algorithm determine whether a resource allocation state is safe?",
+        "answer": "The Banker's Algorithm simulates granting a resource request and checks whether there exists at least one safe sequence of processes such that every process can obtain its remaining maximum declared resources, finish, and release its holdings for subsequent processes. If no safe sequence exists, the request is deferred.",
+        "subtopic": "Banker's Algorithm",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "How does Dijkstra's Banker's Algorithm determine whether a resource allocation state is safe?",
+        "answer": "The Banker's Algorithm simulates granting a resource request and checks whether there exists at least one safe sequence of processes such that every process can obtain its remaining maximum declared resources, finish, and release its holdings for subsequent processes. If no safe sequence exists, the request is deferred.",
+        "subtopic": "Banker's Algorithm",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 88,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (48 words in response)."
+          },
+          "relevance": {
+            "status": "warning",
+            "message": "Moderate topic keyword overlap; verify domain specificity during human review."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.3962,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "45fd7fef-938b-43ca-8f55-d985cb61d8a1",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 14,
+      "content": {
+        "question": "Under what workload conditions does polling outperform interrupt-driven I/O?",
+        "answer": "Interrupt-driven I/O excels for sporadic events because the CPU performs useful work instead of busy-waiting. However, under extremely high packet rates (e.g., 100Gbps NICs), per-packet interrupts trigger interrupt storms; hybrid polling (such as Linux NAPI) disables interrupts during bursts and polls batches efficiently.",
+        "subtopic": "Interrupts vs Polling",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "Under what workload conditions does polling outperform interrupt-driven I/O?",
+        "answer": "Interrupt-driven I/O excels for sporadic events because the CPU performs useful work instead of busy-waiting. However, under extremely high packet rates (e.g., 100Gbps NICs), per-packet interrupts trigger interrupt storms; hybrid polling (such as Linux NAPI) disables interrupts during bursts and polls batches efficiently.",
+        "subtopic": "Interrupts vs Polling",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 72,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (43 words in response)."
+          },
+          "relevance": {
+            "status": "failed",
+            "message": "Low lexical alignment with requested topic 'Operating Systems'."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.4888,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "33b98ce4-ea04-47cc-8e85-dec5e8ccddaf",
+      "dataset_id": "892e7279-873f-45a7-97a2-8d3ac04b695c",
+      "sample_index": 15,
+      "content": {
+        "question": "What CPU and OS state must be saved and restored during a full process context switch?",
+        "answer": "During a context switch, the kernel saves the outgoing process's general-purpose registers, stack pointer, program counter, processor status flags, and FPU/SIMD state into its Process Control Block (PCB), updates scheduling/accounting metadata, switches the page directory base register (e.g., CR3 on x86) if changing address spaces, and restores the incoming process's PCB state.",
+        "subtopic": "Context Switch Mechanics",
+        "difficulty": "Medium"
+      },
+      "original_content": {
+        "question": "What CPU and OS state must be saved and restored during a full process context switch?",
+        "answer": "During a context switch, the kernel saves the outgoing process's general-purpose registers, stack pointer, program counter, processor status flags, and FPU/SIMD state into its Process Control Block (PCB), updates scheduling/accounting metadata, switches the page directory base register (e.g., CR3 on x86) if changing address spaces, and restores the incoming process's PCB state.",
+        "subtopic": "Context Switch Mechanics",
+        "difficulty": "Medium"
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows Question and Answer schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (52 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.4976,
+      "created_at": "2026-12-17T06:19:21.020489+00:00"
+    },
+    {
+      "_id": "785cc86b-8664-49a7-a76e-9f0ae907c430",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 1,
+      "content": {
+        "record_id": "REC-001",
+        "category": "Performance \u2014 Foundational Concepts",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply foundational concepts principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving core principles and architectural building blocks, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Foundational Concepts",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-001",
+        "category": "Performance \u2014 Foundational Concepts",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply foundational concepts principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving core principles and architectural building blocks, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Foundational Concepts",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (51 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.9852,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "0480f9c1-f145-4dc7-8232-54b5ad4bc4fa",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 2,
+      "content": {
+        "record_id": "REC-002",
+        "category": "Performance \u2014 Practical Application",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply practical application principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving real-world implementation patterns and trade-offs, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Practical Application",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-002",
+        "category": "Performance \u2014 Practical Application",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply practical application principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving real-world implementation patterns and trade-offs, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Practical Application",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (50 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.9879,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "5c9cc9b2-ad97-4efe-98c7-a6df8b94f41a",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 3,
+      "content": {
+        "record_id": "REC-003",
+        "category": "Performance \u2014 Troubleshooting & Edge Cases",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply troubleshooting & edge cases principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving common failure modes, bottlenecks, and diagnostic strategies, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Troubleshooting & Edge Cases",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-003",
+        "category": "Performance \u2014 Troubleshooting & Edge Cases",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply troubleshooting & edge cases principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving common failure modes, bottlenecks, and diagnostic strategies, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Troubleshooting & Edge Cases",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (52 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.7923,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "aff7a89b-45bc-4524-b346-c0a765d02f05",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 4,
+      "content": {
+        "record_id": "REC-004",
+        "category": "Performance \u2014 Comparative Analysis",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply comparative analysis principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving comparing competing approaches, algorithms, or design choices, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Comparative Analysis",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-004",
+        "category": "Performance \u2014 Comparative Analysis",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply comparative analysis principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving comparing competing approaches, algorithms, or design choices, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Comparative Analysis",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (52 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.8285,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "15b56d36-2c42-4695-8722-7e45538ff573",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 5,
+      "content": {
+        "record_id": "REC-005",
+        "category": "Performance \u2014 Performance & Optimization",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply performance & optimization principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving latency, throughput, scalability, and resource efficiency considerations, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Performance & Optimization",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-005",
+        "category": "Performance \u2014 Performance & Optimization",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply performance & optimization principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving latency, throughput, scalability, and resource efficiency considerations, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Performance & Optimization",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (52 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "0480f9c1-f145-4dc7-8232-54b5ad4bc4fa",
+      "similarity_score": 0.8782,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "458c4ee9-4d2c-443c-8704-bfa253e5eaf4",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 6,
+      "content": {
+        "record_id": "REC-006",
+        "category": "Performance \u2014 Security & Reliability",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply security & reliability principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving validation, fault tolerance, access control, and risk mitigation, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Security & Reliability",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-006",
+        "category": "Performance \u2014 Security & Reliability",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply security & reliability principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving validation, fault tolerance, access control, and risk mitigation, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Security & Reliability",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (53 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.7747,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "f99d76f3-46c7-4eaf-9af8-ffd014a52e69",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 7,
+      "content": {
+        "record_id": "REC-007",
+        "category": "Performance \u2014 Design Scenario",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply design scenario principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving architecting an end-to-end solution under constraints, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Design Scenario",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-007",
+        "category": "Performance \u2014 Design Scenario",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply design scenario principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving architecting an end-to-end solution under constraints, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Design Scenario",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (51 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "0480f9c1-f145-4dc7-8232-54b5ad4bc4fa",
+      "similarity_score": 0.8654,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "3fcd4049-f7c9-43e2-b327-333ea6b2d70b",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 8,
+      "content": {
+        "record_id": "REC-008",
+        "category": "Performance \u2014 Evaluation Metrics",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply evaluation metrics principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving measuring correctness, quality, and operational effectiveness, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Evaluation Metrics",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-008",
+        "category": "Performance \u2014 Evaluation Metrics",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply evaluation metrics principles to solve a practical challenge in Performance (Scenario 1)?",
+        "expected_output": "When addressing Performance challenges involving measuring correctness, quality, and operational effectiveness, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Evaluation Metrics",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (51 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.8476,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "59a2f211-3d76-45ed-983d-5f1209df85c3",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 9,
+      "content": {
+        "record_id": "REC-009",
+        "category": "Performance \u2014 Foundational Concepts",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply foundational concepts principles to solve a practical challenge in Performance (Scenario 2)?",
+        "expected_output": "When addressing Performance challenges involving core principles and architectural building blocks, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Foundational Concepts",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-009",
+        "category": "Performance \u2014 Foundational Concepts",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply foundational concepts principles to solve a practical challenge in Performance (Scenario 2)?",
+        "expected_output": "When addressing Performance challenges involving core principles and architectural building blocks, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Foundational Concepts",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (51 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "785cc86b-8664-49a7-a76e-9f0ae907c430",
+      "similarity_score": 0.9852,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "359edc9c-4f39-4bd8-b2ea-2191ff4b22c6",
+      "dataset_id": "c002dd34-87ab-4a80-906e-6b383c97ecfa",
+      "sample_index": 10,
+      "content": {
+        "record_id": "REC-010",
+        "category": "Performance \u2014 Practical Application",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply practical application principles to solve a practical challenge in Performance (Scenario 2)?",
+        "expected_output": "When addressing Performance challenges involving real-world implementation patterns and trade-offs, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Practical Application",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-010",
+        "category": "Performance \u2014 Practical Application",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply practical application principles to solve a practical challenge in Performance (Scenario 2)?",
+        "expected_output": "When addressing Performance challenges involving real-world implementation patterns and trade-offs, start by decomposing the requirements outlined in 'Student Performance'. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students. Incorporating constraint: Generate student records with name, age, subject, attendance percentage, marks, and result..",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "Performance",
+            "Performance \u2014 Practical Application",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (50 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "0480f9c1-f145-4dc7-8232-54b5ad4bc4fa",
+      "similarity_score": 0.9879,
+      "created_at": "2026-12-17T07:56:33.782465+00:00"
+    },
+    {
+      "_id": "34759f79-c2b1-4e56-80b4-de7c7b1a551d",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 1,
+      "content": {
+        "record_id": "REC-001",
+        "category": "shopping \u2014 Foundational Concepts",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply foundational concepts principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving core principles and architectural building blocks, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Foundational Concepts",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-001",
+        "category": "shopping \u2014 Foundational Concepts",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply foundational concepts principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving core principles and architectural building blocks, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Foundational Concepts",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Valid",
+        "quality_score": 100,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (38 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "passed",
+            "message": "Distinct phrasing with low lexical repetition."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "approved",
+      "reviewer_comment": "",
+      "reviewed_by": "Demo Human Reviewer",
+      "reviewed_at": "2026-12-17T08:01:39.109671+00:00",
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.9916,
+      "created_at": "2026-12-17T08:00:44.498135+00:00",
+      "reviewed_by_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7"
+    },
+    {
+      "_id": "7cd4c979-6612-4d17-b57c-f94d01656c2b",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 2,
+      "content": {
+        "record_id": "REC-002",
+        "category": "shopping \u2014 Practical Application",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply practical application principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving real-world implementation patterns and trade-offs, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Practical Application",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-002",
+        "category": "shopping \u2014 Practical Application",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply practical application principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving real-world implementation patterns and trade-offs, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Practical Application",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 90,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (37 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "warning",
+            "message": "Moderate phrasing similarity with earlier samples in this batch."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "rejected",
+      "reviewer_comment": "",
+      "reviewed_by": "Demo Human Reviewer",
+      "reviewed_at": "2026-12-17T08:01:41.049828+00:00",
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.9919,
+      "created_at": "2026-12-17T08:00:44.498135+00:00",
+      "reviewed_by_id": "ac6f8bbd-d656-4a5f-b68c-137862649ef7"
+    },
+    {
+      "_id": "24cc5055-a48a-4ee3-a1bc-4b7a549ca65f",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 3,
+      "content": {
+        "record_id": "REC-003",
+        "category": "shopping \u2014 Troubleshooting & Edge Cases",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply troubleshooting & edge cases principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving common failure modes, bottlenecks, and diagnostic strategies, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Troubleshooting & Edge Cases",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-003",
+        "category": "shopping \u2014 Troubleshooting & Edge Cases",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply troubleshooting & edge cases principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving common failure modes, bottlenecks, and diagnostic strategies, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Troubleshooting & Edge Cases",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 90,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (39 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "warning",
+            "message": "Moderate phrasing similarity with earlier samples in this batch."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.9899,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "513bc8af-2622-4e30-8464-d230da93d15f",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 4,
+      "content": {
+        "record_id": "REC-004",
+        "category": "shopping \u2014 Comparative Analysis",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply comparative analysis principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving comparing competing approaches, algorithms, or design choices, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Comparative Analysis",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-004",
+        "category": "shopping \u2014 Comparative Analysis",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply comparative analysis principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving comparing competing approaches, algorithms, or design choices, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Comparative Analysis",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 90,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (39 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "warning",
+            "message": "Moderate phrasing similarity with earlier samples in this batch."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.9936,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "69f234e9-c0cc-40d4-be91-2b77274a406d",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 5,
+      "content": {
+        "record_id": "REC-005",
+        "category": "shopping \u2014 Performance & Optimization",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply performance & optimization principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving latency, throughput, scalability, and resource efficiency considerations, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Performance & Optimization",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-005",
+        "category": "shopping \u2014 Performance & Optimization",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply performance & optimization principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving latency, throughput, scalability, and resource efficiency considerations, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Performance & Optimization",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 90,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (39 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "warning",
+            "message": "Moderate phrasing similarity with earlier samples in this batch."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.9824,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "74c6475a-ed65-41be-a713-5cc4f7f1b5fd",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 6,
+      "content": {
+        "record_id": "REC-006",
+        "category": "shopping \u2014 Security & Reliability",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply security & reliability principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving validation, fault tolerance, access control, and risk mitigation, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Security & Reliability",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-006",
+        "category": "shopping \u2014 Security & Reliability",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply security & reliability principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving validation, fault tolerance, access control, and risk mitigation, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Security & Reliability",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 90,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (40 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "warning",
+            "message": "Moderate phrasing similarity with earlier samples in this batch."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.9914,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "9a2329c4-94c7-465a-9876-5f8476d80a08",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 7,
+      "content": {
+        "record_id": "REC-007",
+        "category": "shopping \u2014 Design Scenario",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply design scenario principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving architecting an end-to-end solution under constraints, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Design Scenario",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-007",
+        "category": "shopping \u2014 Design Scenario",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply design scenario principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving architecting an end-to-end solution under constraints, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Design Scenario",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (38 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "7cd4c979-6612-4d17-b57c-f94d01656c2b",
+      "similarity_score": 0.9921,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "a88437db-6616-45a3-b254-fd958f59f02d",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 8,
+      "content": {
+        "record_id": "REC-008",
+        "category": "shopping \u2014 Evaluation Metrics",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply evaluation metrics principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving measuring correctness, quality, and operational effectiveness, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Evaluation Metrics",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-008",
+        "category": "shopping \u2014 Evaluation Metrics",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply evaluation metrics principles to solve a practical challenge in shopping (Scenario 1)?",
+        "expected_output": "When addressing shopping challenges involving measuring correctness, quality, and operational effectiveness, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Evaluation Metrics",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Warning",
+        "quality_score": 90,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (38 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "warning",
+            "message": "Moderate phrasing similarity with earlier samples in this batch."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "similarity_score": 0.7903,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "9bac3878-3702-425a-9b17-923d77702453",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 9,
+      "content": {
+        "record_id": "REC-009",
+        "category": "shopping \u2014 Foundational Concepts",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply foundational concepts principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving core principles and architectural building blocks, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Foundational Concepts",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-009",
+        "category": "shopping \u2014 Foundational Concepts",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply foundational concepts principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving core principles and architectural building blocks, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Foundational Concepts",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (38 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "34759f79-c2b1-4e56-80b4-de7c7b1a551d",
+      "similarity_score": 0.9916,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "0fb0b018-d4a6-4a96-aec9-7c246bde1f73",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 10,
+      "content": {
+        "record_id": "REC-010",
+        "category": "shopping \u2014 Practical Application",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply practical application principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving real-world implementation patterns and trade-offs, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Practical Application",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-010",
+        "category": "shopping \u2014 Practical Application",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply practical application principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving real-world implementation patterns and trade-offs, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Practical Application",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (37 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "7cd4c979-6612-4d17-b57c-f94d01656c2b",
+      "similarity_score": 0.9919,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "e0ef454f-c3b8-4179-9dff-dbb89d2870b9",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 11,
+      "content": {
+        "record_id": "REC-011",
+        "category": "shopping \u2014 Troubleshooting & Edge Cases",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply troubleshooting & edge cases principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving common failure modes, bottlenecks, and diagnostic strategies, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Troubleshooting & Edge Cases",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-011",
+        "category": "shopping \u2014 Troubleshooting & Edge Cases",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply troubleshooting & edge cases principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving common failure modes, bottlenecks, and diagnostic strategies, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Troubleshooting & Edge Cases",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (39 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "24cc5055-a48a-4ee3-a1bc-4b7a549ca65f",
+      "similarity_score": 0.9899,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "43e87616-4fd5-4a24-9ea8-9b8a19e54fef",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 12,
+      "content": {
+        "record_id": "REC-012",
+        "category": "shopping \u2014 Comparative Analysis",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply comparative analysis principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving comparing competing approaches, algorithms, or design choices, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Comparative Analysis",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-012",
+        "category": "shopping \u2014 Comparative Analysis",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply comparative analysis principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving comparing competing approaches, algorithms, or design choices, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Comparative Analysis",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (39 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "513bc8af-2622-4e30-8464-d230da93d15f",
+      "similarity_score": 0.9936,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "9984b341-94c0-408f-972b-488a09c3ebed",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 13,
+      "content": {
+        "record_id": "REC-013",
+        "category": "shopping \u2014 Performance & Optimization",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply performance & optimization principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving latency, throughput, scalability, and resource efficiency considerations, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Performance & Optimization",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-013",
+        "category": "shopping \u2014 Performance & Optimization",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply performance & optimization principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving latency, throughput, scalability, and resource efficiency considerations, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Performance & Optimization",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (39 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "69f234e9-c0cc-40d4-be91-2b77274a406d",
+      "similarity_score": 0.9824,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "28f2769e-f39b-45e5-a72d-174a70a43574",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 14,
+      "content": {
+        "record_id": "REC-014",
+        "category": "shopping \u2014 Security & Reliability",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply security & reliability principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving validation, fault tolerance, access control, and risk mitigation, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Security & Reliability",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-014",
+        "category": "shopping \u2014 Security & Reliability",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply security & reliability principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving validation, fault tolerance, access control, and risk mitigation, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Security & Reliability",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (40 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "74c6475a-ed65-41be-a713-5cc4f7f1b5fd",
+      "similarity_score": 0.9914,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    },
+    {
+      "_id": "06e96270-04e7-43af-9d19-07a0e88b052f",
+      "dataset_id": "bce9b040-6f79-4955-92f1-d1f9c707018d",
+      "sample_index": 15,
+      "content": {
+        "record_id": "REC-015",
+        "category": "shopping \u2014 Design Scenario",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply design scenario principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving architecting an end-to-end solution under constraints, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Design Scenario",
+            "Medium"
+          ]
+        }
+      },
+      "original_content": {
+        "record_id": "REC-015",
+        "category": "shopping \u2014 Design Scenario",
+        "difficulty": "Medium",
+        "prompt_or_input": "How would you apply design scenario principles to solve a practical challenge in shopping (Scenario 2)?",
+        "expected_output": "When addressing shopping challenges involving architecting an end-to-end solution under constraints, start by decomposing the requirements outlined in 'Online Shopping '. A structured workflow evaluates trade-offs, validates inputs against domain constraints, and verifies consistency for Second-year engineering students.",
+        "metadata": {
+          "audience": "Second-year engineering students",
+          "key_concepts": [
+            "shopping",
+            "shopping \u2014 Design Scenario",
+            "Medium"
+          ]
+        }
+      },
+      "validation": {
+        "status": "Invalid",
+        "quality_score": 78,
+        "checks": {
+          "missing_values": {
+            "status": "passed",
+            "message": "All required and auxiliary fields are populated."
+          },
+          "formatting": {
+            "status": "passed",
+            "message": "Follows structured JSON Records schema."
+          },
+          "completeness": {
+            "status": "passed",
+            "message": "Complete prompt/output pair (38 words in response)."
+          },
+          "relevance": {
+            "status": "passed",
+            "message": "Strong topic alignment (2 domain keyword match(es))."
+          },
+          "repetition": {
+            "status": "failed",
+            "message": "High phrase repetition or near-identical overlap with another sample."
+          }
+        },
+        "disclaimer": "Quality score is an automated structural, relevance, and consistency indicator only. It is NOT proof of factual correctness\u2014human review is recommended."
+      },
+      "review_status": "pending",
+      "reviewer_comment": "",
+      "reviewed_by": null,
+      "reviewed_at": null,
+      "was_edited": false,
+      "is_duplicate": true,
+      "duplicate_of": "7cd4c979-6612-4d17-b57c-f94d01656c2b",
+      "similarity_score": 0.9921,
+      "created_at": "2026-12-17T08:00:44.498135+00:00"
+    }
+  ]
+}

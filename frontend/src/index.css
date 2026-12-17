@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.navy-gradient {
+  background: linear-gradient(135deg, #040914 0%, #081226 50%, #0f1d36 100%);
+}
+
+.blue-accent-gradient {
+  background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 55%, #3b82f6 100%);
+}
+
+.card-surface {
+  @apply bg-white border border-slate-200/90 rounded-xl shadow-sm;
+}
